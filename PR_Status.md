@@ -1,6 +1,6 @@
 # Pull Request Status
 
-Updated: 2025-08-04 21:31:40
+Updated: 2025-08-04 21:40:38
 
 | PR | Title | 状態 | Reviewers | Assignees | Status | Sub-issues progress | Priority | Size | Estimate | Start date | End date | Sprint |
 | --- | ----- | ---- | --------- | --------- | ------ | ------------------- | -------- | ---- | -------- | ---------- | --------- | ------ |
